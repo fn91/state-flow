@@ -1,15 +1,17 @@
-# 🚀 StateFlow v1.0 - Visualizador de Estado en React
+# 🚀 StateFlow v1.2 - Visualizador de Estado en React
 
-**StateFlow** es una herramienta pedagógica diseñada para visualizar cómo fluye la información en una arquitectura de React utilizando **Context API**. El proyecto demuestra el manejo de estados globales, la optimización de renderizado y el uso de micro-interacciones para mejorar la experiencia de usuario (UX).
+**StateFlow** es una herramienta pedagógica diseñada para visualizar cómo fluye la información en una arquitectura de React utilizando **Context API**. El proyecto demuestra el manejo de estados globales, la optimización de renderizado y el uso de micro-interacciones premium para mejorar la experiencia de usuario (UX).
 
 ---
 
-## 🛠️ Stack Tecnológico
+## 🛠️ Stack Tecnológico Modernizado
 
-* **React 18**: Biblioteca principal.
-* **Vite**: Herramienta de construcción ultra rápida.
-* **Context API**: Gestión de estado global sin librerías externas.
-* **CSS Moderno**: Diseño Cyber-Tech con Glassmorphism y animaciones de keyframes.
+*   **React 19**: Aprovechando las últimas mejoras de rendimiento y estabilidad.
+*   **Vite 7**: Herramienta de construcción ultra rápida de última generación.
+*   **pnpm 11**: Gestión de paquetes eficiente y segura.
+*   **Context API**: Gestión de estado global nativa.
+*   **Diseño Premium (Midnight Slate & Emerald)**: Interfaz sofisticada con **Bento Grid**, Glassmorphism y animaciones fluidas (Outfit & Inter fonts).
+*   **Seguridad Reforzada**: Implementación de **Content Security Policy (CSP)** para prevenir ataques XSS.
 
 ---
 
@@ -20,33 +22,36 @@ Implementé una arquitectura de **Provider/Consumer** para evitar el *Prop Drill
 
 ### 2. Optimización de Renderizado
 El proyecto incluye un componente "Puente" (`Canal`) que demuestra la eficiencia de React:
-* Al escribir en el `Emisor`, el `Canal` **no se re-renderiza** (lo que se comprueba mediante logs en consola), optimizando así el rendimiento de la aplicación.
+*   Al escribir en el `Emisor`, el `Canal` **no se re-renderiza** (comprobado vía logs), optimizando el rendimiento.
 
-### 3. Inmutabilidad y Persistencia de Historial
-Manejo de arrays inmutables para registrar los últimos 5 mensajes enviados. Se utiliza el operador *spread* para garantizar que React detecte los cambios de estado de forma predecible.
-
-### 4. Micro-interacciones y Accesibilidad
-* **Animaciones de Pulso**: Uso de `useEffect` para sincronizar destellos visuales con la llegada de nuevos datos.
-* **Accesibilidad**: Implementación de `aria-live="polite"` para que los lectores de pantalla notifiquen los cambios de estado automáticamente.
+### 3. Inmutabilidad y Historial
+Manejo de arrays inmutables para registrar los últimos 5 mensajes enviados, garantizando que React detecte los cambios de forma predecible.
 
 ---
 
 ## 🚀 Instalación y Uso
 
-1.  Clona el repositorio:
+1.  **Clona el repositorio**:
     ```bash
-    git clone [https://github.com/tu-usuario/state-flow.git](https://github.com/tu-usuario/state-flow.git)
+    git clone https://github.com/tu-usuario/state-flow.git
     ```
-2.  Instala las dependencias:
+2.  **Instala las dependencias con pnpm**:
     ```bash
-    npm install
+    pnpm install
     ```
-3.  Inicia el servidor de desarrollo:
+3.  **Inicia el servidor de desarrollo**:
     ```bash
-    npm run dev
+    pnpm dev
     ```
 
 ---
 
+## 🛡️ Auditoría y Seguridad
+*   **CSP (Content Security Policy)**: Se ha integrado una política de seguridad estricta en el `index.html` para mitigar riesgos de inyección de código.
+*   **Dependencias**: Limpias de vulnerabilidades según auditoría de `pnpm audit`.
+*   **Escapado de Datos**: Uso de renderizado nativo de React para asegurar que todo input de usuario sea tratado como texto plano, previniendo XSS.
+
+---
+
 ## 🧠 Desafíos Superados
-Durante el desarrollo, tuve que manejar las **Reglas de los Hooks** de React, asegurándome de que `useContext` y `useState` se llamaran siempre en el nivel superior de los componentes, evitando llamadas condicionales que podrían romper el ciclo de vida de la aplicación.
+Durante la última actualización, migramos el sistema de `npm` a `pnpm` v11, gestionando los permisos de construcción de dependencias críticas como `esbuild`. También rediseñamos la interfaz para cumplir con estándares estéticos de nivel e-commerce, manteniendo la integridad de la lógica original de React.
